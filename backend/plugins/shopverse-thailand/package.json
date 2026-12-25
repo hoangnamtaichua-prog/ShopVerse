@@ -1,0 +1,32 @@
+{
+  "name": "@shopverse/plugin-thailand",
+  "version": "0.1.0-alpha.1",
+  "private": true,
+  "description": "ShopVerse Thailand region pack — registers a flat 7% VAT TaxStrategy. Disabled by default; enable in backend/plugins.config.ts for Thailand deployments (disable other region packs first, since TaxStrategy is single-mode).",
+  "license": "BUSL-1.1",
+  "author": "Vivek Negi <vivironycrazy@gmail.com>",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rimraf dist",
+    "test": "jest"
+  },
+  "peerDependencies": {
+    "@shopverse/sdk": "^0.1.0-alpha.1"
+  },
+  "devDependencies": {
+    "@shopverse/sdk": "file:../../../packages/sdk",
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.10.7",
+    "jest": "^29.7.0",
+    "rimraf": "^6.0.1",
+    "ts-jest": "^29.2.5",
+    "typescript": "^5.7.3"
+  }
+}
